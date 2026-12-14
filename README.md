@@ -1,29 +1,11 @@
-# Descrición
+# IABasicaFisica
 
-Emprega este arquivo para describir os cambios do teu proxecto.
+## Pruebas de balas
+- `ShellSimple`: línea recta con Translate, sin gravedad.
+- `ShellPhysicsSimulated`: física simulada a mano (drag y gravedad).
+- `ShellSimplelRigidbody`: Rigidbody real, parábola y explosión.
 
-Utiliza o formato en markdown coas marcas básicas que aparcen no seguinte exemplo:
-
-# Título principal
-## Subtítulo
-
-Texto normal con **negriña** e *cursiva*.
-
-- Lista 1
-- Lista 2
-
-[Ligazón](https://exemplo.com)
-
-
-```csharp
-using UnityEngine;
-
-public class OlaMundo : MonoBehaviour
-{
-    void Start()
-    {
-        Debug.Log("Ola, mundo desde C#!");
-    }
-}
-
-```
+## Cambios realizados
+- Nuevo script `TanksTurretController.cs`: torreta fija derivada del Enemy
+  (sin movimiento, con cadencia configurable).
+- Nueva escena `TanksTorreta.unity` con la torreta añadida.
